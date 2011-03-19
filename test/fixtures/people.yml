@@ -1,0 +1,17 @@
+# Read about fixtures at http://ar.rubyonrails.org/classes/Fixtures.html
+
+one:
+  first_name: MyString
+  last_name: MyString
+  identity_code: MyString
+  birth_date: 2011-03-19
+  created_by: 1
+  updated_by: 1
+
+two:
+  first_name: MyString
+  last_name: MyString
+  identity_code: MyString
+  birth_date: 2011-03-19
+  created_by: 1
+  updated_by: 1

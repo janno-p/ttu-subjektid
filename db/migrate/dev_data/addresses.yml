@@ -1,0 +1,186 @@
+aadress1:
+  id: 1
+  address_type_id: 1
+  subject_id: 1
+  subject_type_id: 1
+  country: Eesti
+  county: Harjumaa
+  town_village: Tallinn
+  street_address: Liivalaia 34A-11
+  zipcode: 5262633
+
+aadress1:
+  id: 2
+  address_type_id: 2
+  subject_id: 1
+  subject_type_id: 1
+  country: Eesti
+  county: Tartumaa
+  town_village: Tartu
+  street_address: Kuuse 111
+  zipcode: 434443
+
+aadress3:
+  id: 3
+  address_type_id: 2
+  subject_id: 1
+  subject_type_id: 1
+  country: Rootsi
+  county: Stockholm
+  town_village: Vaxholm
+  street_address: Gustav Vasa 45
+  zipcode: 5647474
+
+aadress4:
+  id: 4
+  address_type_id: 1
+  subject_id: 2
+  subject_type_id: 1
+  country: Eesti
+  county: Harjumaa
+  town_village: Tallinn
+  street_address: Tartu mnt. 67
+  zipcode: 123333
+
+aadress5:
+  id: 5
+  address_type_id: 2
+  subject_id: 2
+  subject_type_id: 1
+  country: Eesti
+  county: Valgamaa
+  town_village: Valga
+  street_address: Tamme 55
+  zipcode: 1111
+
+aadress6:
+  id: 6
+  address_type_id: 2
+  subject_id: 2
+  subject_type_id: 1
+  country: Eesti
+  county: Pärnumaa
+  town_village: Pärnu
+  street_address: Tuule 5
+  zipcode: 6677272
+
+aadress7:
+  id: 7
+  address_type_id: 1
+  subject_id: 3
+  subject_type_id: 1
+  country: Eesti
+  county: Harjumaa
+  town_village: Tallinn
+  street_address: Narva mnt. 67
+  zipcode: 4545656
+
+aadress8:
+  id: 8
+  address_type_id: 2
+  subject_id: 3
+  subject_type_id: 1
+  country: Eesti
+  county: Valgamaa
+  town_village: Valga
+  street_address: Traktori 55
+  zipcode: 78382
+
+aadress9:
+  id: 9
+  address_type_id: 2
+  subject_id: 3
+  subject_type_id: 1
+  country: Eesti
+  county: Pärnumaa
+  town_village: Pärnu
+  street_address: Kuuse 5
+  zipcode: 6677272
+
+aadress10:
+  id: 10
+  address_type_id: 1
+  subject_id: 4
+  subject_type_id: 1
+  country: Eesti
+  county: Harjumaa
+  town_village: Tallinn
+  street_address: Akadeemia 21
+  zipcode: 6663363
+
+aadress11:
+  id: 11
+  address_type_id: 2
+  subject_id: 4
+  subject_type_id: 1
+  country: Eesti
+  county: Valgamaa
+  town_village: Valga
+  street_address: Lennuki 55
+  zipcode: 78382
+
+aadress12:
+  id: 12
+  address_type_id: 2
+  subject_id: 4
+  subject_type_id: 1
+  country: Eesti
+  county: Pärnumaa
+  town_village: Pärnu
+  street_address: Mereranna 95
+  zipcode: 1112222
+
+aadress13:
+  id: 13
+  address_type_id: 1
+  subject_id: 5
+  subject_type_id: 1
+  country: Eesti
+  county: Harjumaa
+  town_village: Tallinn
+  street_address: Akadeemia 21
+  zipcode: 6663363
+
+aadress14:
+  id: 14
+  address_type_id: 2
+  subject_id: 5
+  subject_type_id: 1
+  country: Eesti
+  county: Valgamaa
+  town_village: Valga
+  street_address: Rongi 55
+  zipcode: 78382
+
+aadress15:
+  id: 15
+  address_type_id: 2
+  subject_id: 5
+  subject_type_id: 1
+  country: Eesti
+  county: Pärnumaa
+  town_village: Pärnu
+  street_address: Pilvekese 95
+  zipcode: 1112222
+
+aadress16:
+  id: 16
+  address_type_id: 3
+  subject_id: 2
+  subject_type_id: 2
+  country: Eesti
+  county: Harjumaa
+  town_village: Tallinn
+  street_address: Akadeemia 21A
+  zipcode: 6663363
+
+aadress17:
+  id: 17
+  address_type_id: 2
+  subject_id: 2
+  subject_type_id: 2
+  country: Eesti
+  county: Pärnumaa
+  town_village: Pärnu
+  street_address: Torukese 95
+  zipcode: 1112222

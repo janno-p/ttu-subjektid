@@ -1,0 +1,47 @@
+attribute1:
+  id: 1
+  subject_id: 2
+  subject_attribute_type_id: 2
+  subject_type_id: 2
+  value_number: 1998
+  data_type: 2
+
+attribute2:
+  id: 2
+  subject_id: 2
+  subject_attribute_type_id: 1
+  subject_type_id: 2
+  value_text: Torupood
+  data_type: 1
+
+attribute3:
+  id: 3
+  subject_id: 2
+  subject_attribute_type_id: 1
+  subject_type_id: 2
+  value_text: Kanalisatsioonitööd
+  data_type: 1
+
+attribute4:
+  id: 4
+  subject_id: 1
+  subject_attribute_type_id: 3
+  subject_type_id: 1
+  value_text: Jah
+  data_type: 1
+
+attribute5:
+  id: 5
+  subject_id: 1
+  subject_attribute_type_id: 4
+  subject_type_id: 3
+  value_number: 12
+  data_type: 2
+
+attribute6:
+  id: 6
+  subject_id: 1
+  subject_attribute_type_id: 5
+  subject_type_id: 4
+  value_text: Mootorrattad
+  data_type: 1

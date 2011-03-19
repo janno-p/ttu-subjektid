@@ -1,0 +1,177 @@
+contact1:
+  id: 1
+  subject_type_id: 1
+  subject_id: 1
+  contact_type_id: 1
+  value_text: juhan@juurikas.ee
+  orderby: 1
+
+contact2:
+  id: 2
+  subject_type_id: 1
+  subject_id: 1
+  contact_type_id: 1
+  value_text: juhan333@hotmail.com
+  orderby: 2
+
+contact3:
+  id: 3
+  subject_type_id: 1
+  subject_id: 1
+  contact_type_id: 2
+  value_text: +372 829392
+  orderby: 1
+
+contact4:
+  id: 4
+  subject_type_id: 1
+  subject_id: 1
+  contact_type_id: 2
+  value_text: +372 945352
+  orderby: 2
+
+contact5:
+  id: 5
+  subject_type_id: 1
+  subject_id: 2
+  contact_type_id: 1
+  value_text: marten.maasikas@yhendatudsysteemid.ee
+  orderby: 1
+
+contact6:
+  id: 6
+  subject_type_id: 1
+  subject_id: 2
+  contact_type_id: 1
+  value_text: marten14@hotmail.com
+  orderby: 2
+
+contact7:
+  id: 7
+  subject_type_id: 1
+  subject_id: 2
+  contact_type_id: 2
+  value_text: +372 67272
+  orderby: 1
+
+contact8:
+  id: 8
+  subject_type_id: 1
+  subject_id: 2
+  contact_type_id: 2
+  value_text: +372 19203
+  orderby: 2
+
+contact9:
+  id: 9
+  subject_type_id: 1
+  subject_id: 3
+  contact_type_id: 1
+  value_text: tanel.tuisk@yhendatudsysteemid.ee
+  orderby: 1
+
+contact10:
+  id: 10
+  subject_type_id: 1
+  subject_id: 3
+  contact_type_id: 1
+  value_text: tanel4r@hotmail.com
+  orderby: 2
+
+contact11:
+  id: 11
+  subject_type_id: 1
+  subject_id: 3
+  contact_type_id: 2
+  value_text: +372 67272
+  orderby: 1
+
+contact12:
+  id: 12
+  subject_type_id: 1
+  subject_id: 3
+  contact_type_id: 2
+  value_text: +372 19203
+  orderby: 2
+
+contact13:
+  id: 13
+  subject_type_id: 1
+  subject_id: 4
+  contact_type_id: 1
+  value_text: kaarel.klient@klient.ee
+  orderby: 1
+
+contact14:
+  id: 14
+  subject_type_id: 1
+  subject_id: 4
+  contact_type_id: 1
+  value_text: kaarel@hotmail.com
+  orderby: 2
+
+contact15:
+  id: 15
+  subject_type_id: 1
+  subject_id: 4
+  contact_type_id: 2
+  value_text: +372 5352
+  orderby: 1
+
+contact16:
+  id: 16
+  subject_type_id: 1
+  subject_id: 4
+  contact_type_id: 2
+  value_text: +372 2323
+  orderby: 2
+
+contact17:
+  id: 17
+  subject_type_id: 1
+  subject_id: 5
+  contact_type_id: 1
+  value_text: anna.aru@klient.ee
+  orderby: 1
+
+contact18:
+  id: 18
+  subject_type_id: 1
+  subject_id: 5
+  contact_type_id: 1
+  value_text: annaaru@hotmail.com
+  orderby: 2
+
+contact19:
+  id: 19
+  subject_type_id: 1
+  subject_id: 5
+  contact_type_id: 2
+  value_text: +372 5352
+  orderby: 1
+
+contact20:
+  id: 20
+  subject_type_id: 1
+  subject_id: 5
+  contact_type_id: 2
+  value_text: +372 2323
+  orderby: 2
+
+contact21:
+  id: 21
+  subject_type_id: 2
+  subject_id: 2
+  contact_type_id: 2
+  value_text: +372 2323
+  orderby: 1
+  note: Infotelefon
+
+contact22:
+  id: 22
+  subject_type_id: 1
+  subject_id: 6
+  contact_type_id: 2
+  value_text: +372 2323
+  orderby: 1
+  note: Töötelefon

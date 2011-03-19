@@ -1,0 +1,11 @@
+# Read about fixtures at http://ar.rubyonrails.org/classes/Fixtures.html
+
+one:
+  person_id: 1
+  enterprise_id: 1
+  enterprise_person_relation_type_id: 1
+
+two:
+  person_id: 1
+  enterprise_id: 1
+  enterprise_person_relation_type_id: 1

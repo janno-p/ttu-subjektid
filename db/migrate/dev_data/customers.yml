@@ -1,0 +1,14 @@
+customer1:
+  id: 1
+  subject_id: 4
+  subject_type_id: 1
+
+customer2:
+  id: 2
+  subject_id: 5
+  subject_type_id: 1
+
+customer3:
+  id: 3
+  subject_id: 2
+  subject_type_id: 2

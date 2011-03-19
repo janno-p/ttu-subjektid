@@ -1,0 +1,23 @@
+employee_role_1:
+  id: 1
+  employee_id: 1
+  employee_role_type_id: 3
+  active: true
+
+employee_role_2:
+  id: 2
+  employee_id: 1
+  employee_role_type_id: 2
+  active: true
+
+employee_role_3:
+  id: 3
+  employee_id: 2
+  employee_role_type_id: 2
+  active: true
+
+employee_role_4:
+  id: 4
+  employee_id: 3
+  employee_role_type_id: 2
+  active: true

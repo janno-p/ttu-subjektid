@@ -1,0 +1,21 @@
+# Read about fixtures at http://ar.rubyonrails.org/classes/Fixtures.html
+
+one:
+  subject_id: 1
+  subject_attribute_type_id: 1
+  subject_type_id: 1
+  orderby: 1
+  value_text: MyText
+  value_number: 1
+  value_date: 2011-03-20
+  data_type: 1
+
+two:
+  subject_id: 1
+  subject_attribute_type_id: 1
+  subject_type_id: 1
+  orderby: 1
+  value_text: MyText
+  value_number: 1
+  value_date: 2011-03-20
+  data_type: 1

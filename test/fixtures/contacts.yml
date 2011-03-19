@@ -1,0 +1,17 @@
+# Read about fixtures at http://ar.rubyonrails.org/classes/Fixtures.html
+
+one:
+  subject_id: 1
+  contact_type_id: 1
+  value_text: MyText
+  orderby: 1
+  subject_type_id: 1
+  note: MyText
+
+two:
+  subject_id: 1
+  contact_type_id: 1
+  value_text: MyText
+  orderby: 1
+  subject_type_id: 1
+  note: MyText

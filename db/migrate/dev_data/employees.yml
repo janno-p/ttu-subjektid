@@ -1,0 +1,17 @@
+employee1:
+  id: 1
+  person_id: 1
+  enterprise_id: 1
+  active: true
+
+employee2:
+  id: 2
+  person_id: 2
+  enterprise_id: 1
+  active: true
+
+employee3:
+  id: 3
+  person_id: 3
+  enterprise_id: 1
+  active: true

@@ -1,0 +1,41 @@
+person1:
+  id: 1
+  first_name: Juhan
+  last_name: Juurikas
+  identity_code: 54637474
+  birth_date: 1967-11-11
+
+person2:
+  id: 2
+  first_name: Marten
+  last_name: Maasikas
+  identity_code: 672727337XX
+  birth_date: 1977-11-11
+
+person3:
+  id: 3
+  first_name: Tanel
+  last_name: Tuisk
+  identity_code: 672727337XX
+  birth_date: 1980-11-11
+
+person4:
+  id: 4
+  first_name: Kaarel
+  last_name: Klient
+  identity_code: 5555555555XXXX
+  birth_date: 1970-11-11
+
+person5:
+  id: 5
+  first_name: Anna
+  last_name: Aru
+  identity_code: 57838222
+  birth_date: 1975-11-11
+
+person6:
+  id: 6
+  first_name: Tauno
+  last_name: Toru
+  identity_code: 672727337XX
+  birth_date: 1977-11-11

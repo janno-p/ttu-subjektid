@@ -1,0 +1,11 @@
+# Read about fixtures at http://ar.rubyonrails.org/classes/Fixtures.html
+
+one:
+  employee_id: 1
+  employee_role_type_id: 1
+  active: false
+
+two:
+  employee_id: 1
+  employee_role_type_id: 1
+  active: false
