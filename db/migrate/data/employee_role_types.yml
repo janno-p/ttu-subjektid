@@ -1,0 +1,15 @@
+laotootaja:
+  id: 1
+  type_name: Laotöötaja
+
+remonditeelimuste_vastuvotja:
+  id: 2
+  type_name: Remonditellimuste vastuvõtja
+
+dokumendihaldur:
+  id: 3
+  type_name: Dokumendihaldur
+
+kliendihaldur:
+  id: 4
+  type_name: Kliendihaldur

@@ -1,0 +1,12 @@
+pohiaadress:
+  id: 1
+  type_name: Põhiaadress
+
+lisaaadress:
+  id: 2
+  type_name: Lisaaadress
+
+tegevuskohaaadress:
+  id: 3
+  type_name: Ettevõtte juriidiline aadress
+

@@ -1,0 +1,7 @@
+email:
+  id: 1
+  type_name: E-mail
+
+telefon:
+  id: 2
+  type_name: Telefon

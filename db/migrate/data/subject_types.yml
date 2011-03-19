@@ -1,0 +1,15 @@
+isik:
+  id: 1
+  type_name: Isik
+
+ettevote:
+  id: 2
+  type_name: Ettevõte
+
+tootaja:
+  id: 3
+  type_name: Töötaja
+
+klient:
+  id: 4
+  type_name: Klient

@@ -1,0 +1,19 @@
+ettevotte_esindaja:
+  id: 1
+  type_name: Ettevõtte esindaja
+
+sekretar:
+  id: 2
+  type_name: Sekretär
+
+muugiesindaja:
+  id: 3
+  type_name: Müügiesindaja
+
+juhatuse_liige:
+  id: 4
+  type_name: Juhatuse liige
+
+direktor:
+  id: 5
+  type_name: Direktor
