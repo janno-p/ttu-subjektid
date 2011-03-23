@@ -3,27 +3,44 @@ attribute_type_1:
   subject_type_id: 2
   type_name: Tegevusalad
   data_type: 1
+  orderby: 1
+  required: false
 
 attribute_type_2:
   id: 2
   subject_type_id: 2
   type_name: Asutamise aasta
   data_type: 2
+  orderby: 2
+  required: false
 
 attribute_type_3:
   id: 3
   subject_type_id: 1
   type_name: Eesti resident
   data_type: 1
+  orderby: 1
+  required: false
 
 attribute_type_4:
   id: 4
   subject_type_id: 2
   type_name: Laste arv
   data_type: 2
+  orderby: 2
+  required: false
 
 attribute_type_5:
   id: 5
   subject_type_id: 4
   type_name: Kliendi huvialad
   data_type: 1
+  orderby: 1
+  required: false
+
+attribute_type_6:
+  id: 6
+  subject_type_id: 4
+  type_name: Allahindluse protsent
+  orderby: 2
+  required: false

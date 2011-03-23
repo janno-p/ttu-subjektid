@@ -5,6 +5,7 @@ attribute1:
   subject_type_id: 2
   value_number: 1998
   data_type: 2
+  orderby: 1
 
 attribute2:
   id: 2
@@ -13,6 +14,7 @@ attribute2:
   subject_type_id: 2
   value_text: Torupood
   data_type: 1
+  orderby: 2
 
 attribute3:
   id: 3
@@ -21,6 +23,7 @@ attribute3:
   subject_type_id: 2
   value_text: Kanalisatsioonitööd
   data_type: 1
+  orderby: 3
 
 attribute4:
   id: 4
@@ -32,16 +35,102 @@ attribute4:
 
 attribute5:
   id: 5
+  subject_id: 2
+  subject_attribute_type_id: 3
+  subject_type_id: 1
+  value_text: Jah
+  data_type: 1
+
+attribute6:
+  id: 6
+  subject_id: 3
+  subject_attribute_type_id: 3
+  subject_type_id: 1
+  value_text: Jah
+  data_type: 1
+
+attribute7:
+  id: 7
+  subject_id: 4
+  subject_attribute_type_id: 3
+  subject_type_id: 1
+  value_text: Jah
+  data_type: 1
+
+attribute8:
+  id: 8
+  subject_id: 5
+  subject_attribute_type_id: 3
+  subject_type_id: 1
+  value_text: Jah
+  data_type: 1
+
+attribute9:
+  id: 9
+  subject_id: 6
+  subject_attribute_type_id: 3
+  subject_type_id: 1
+  value_text: Ei
+  data_type: 1
+
+attribute10:
+  id: 10
   subject_id: 1
   subject_attribute_type_id: 4
   subject_type_id: 3
   value_number: 12
   data_type: 2
 
-attribute6:
-  id: 6
+attribute11:
+  id: 11
   subject_id: 1
   subject_attribute_type_id: 5
   subject_type_id: 4
   value_text: Mootorrattad
   data_type: 1
+  orderby: 1
+
+attribute12:
+  id: 12
+  subject_id: 1
+  subject_attribute_type_id: 6
+  subject_type_id: 4
+  value_number: 10
+  data_type: 2
+  orderby: 2
+
+attribute13:
+  id: 13
+  subject_id: 2
+  subject_attribute_type_id: 5
+  subject_type_id: 4
+  value_text: Lilled
+  data_type: 1
+  orderby: 1
+
+attribute14:
+  id: 14
+  subject_id: 2
+  subject_attribute_type_id: 6
+  subject_type_id: 4
+  value_number: 10
+  data_type: 2
+  orderby: 2
+
+attribute15:
+  id: 15
+  subject_id: 3
+  subject_attribute_type_id: 5
+  subject_type_id: 4
+  value_text: Lilled
+  data_type: 1
+  orderby: 1
+
+attribute16:
+  id: 16
+  subject_id: 3
+  subject_attribute_type_id: 6
+  subject_type_id: 4
+  value_number: 10
+  data_type: 2
+  orderby: 2
