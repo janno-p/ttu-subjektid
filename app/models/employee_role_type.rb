@@ -1,2 +1,6 @@
 class EmployeeRoleType < ActiveRecord::Base
+	WAREHOUSE_WORKER = 1
+	REPAIR_ORDERS_TAKER = 2
+	RECORDS_MANAGER = 3
+	CUSTOMER_MANAGER = 4
 end

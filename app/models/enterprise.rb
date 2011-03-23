@@ -1,4 +1,4 @@
 class Enterprise < ActiveRecord::Base
-  has_many :struct_units
-  has_many :employees
+  has_many :addresses
+  has_many :contacts
 end

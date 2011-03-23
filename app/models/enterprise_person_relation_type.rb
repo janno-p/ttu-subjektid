@@ -1,2 +1,7 @@
 class EnterprisePersonRelationType < ActiveRecord::Base
+	ENTERPRISE_REPRESENTATIVE = 1
+	SECRETARY = 2
+	SALES_REPRESENTATIVE = 3
+	BOARD_MEMBER = 4
+	DIRECTOR = 5
 end
