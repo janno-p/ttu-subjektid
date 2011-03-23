@@ -8,6 +8,7 @@ class CreateUserAccounts < ActiveRecord::Migration
       t.integer :status
       t.date :valid_from
       t.date :valid_to
+      t.boolean :password_never_expires
       t.integer :created_by
       t.integer :updated_by
       t.timestamps

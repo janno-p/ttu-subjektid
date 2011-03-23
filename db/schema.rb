@@ -85,7 +85,6 @@ ActiveRecord::Schema.define(:version => 20110319223534) do
   create_table "employees", :force => true do |t|
     t.integer  "person_id"
     t.integer  "enterprise_id"
-    t.integer  "struct_unit_id"
     t.boolean  "active"
     t.datetime "created_at"
     t.datetime "updated_at"
@@ -93,7 +92,6 @@ ActiveRecord::Schema.define(:version => 20110319223534) do
 
   add_index "employees", ["enterprise_id"], :name => "index_employees_on_enterprise_id"
   add_index "employees", ["person_id"], :name => "index_employees_on_person_id"
-  add_index "employees", ["struct_unit_id"], :name => "index_employees_on_struct_unit_id"
 
   create_table "enterprise_person_relation_types", :force => true do |t|
     t.string "type_name", :limit => 200
@@ -141,26 +139,12 @@ ActiveRecord::Schema.define(:version => 20110319223534) do
   add_index "people", ["identity_code"], :name => "index_people_on_identity_code"
   add_index "people", ["last_name"], :name => "index_people_on_last_name"
 
-  create_table "struct_units", :force => true do |t|
-    t.integer  "enterprise_id"
-    t.integer  "upper_unit_id"
-    t.integer  "level"
-    t.string   "name",          :limit => 200
-    t.datetime "created_at"
-    t.datetime "updated_at"
-  end
-
-  add_index "struct_units", ["enterprise_id"], :name => "index_struct_units_on_enterprise_id"
-  add_index "struct_units", ["name"], :name => "index_struct_units_on_name"
-  add_index "struct_units", ["upper_unit_id"], :name => "index_struct_units_on_upper_unit_id"
-
   create_table "subject_attribute_types", :force => true do |t|
     t.integer  "subject_type_id"
-    t.string   "type_name",           :limit => 200
-    t.string   "data_type",           :limit => 100
+    t.string   "type_name",          :limit => 200
+    t.integer  "data_type"
     t.integer  "orderby"
     t.boolean  "required"
-    t.boolean  "multiple_attributes"
     t.boolean  "created_by_default"
     t.datetime "created_at"
     t.datetime "updated_at"
@@ -196,11 +180,12 @@ ActiveRecord::Schema.define(:version => 20110319223534) do
   create_table "user_accounts", :force => true do |t|
     t.integer  "subject_type_id"
     t.integer  "subject_id"
-    t.string   "username",        :limit => 50
-    t.string   "passw",           :limit => 300
+    t.string   "username",               :limit => 50
+    t.string   "passw",                  :limit => 300
     t.integer  "status"
     t.date     "valid_from"
     t.date     "valid_to"
+    t.boolean  "password_never_expires"
     t.integer  "created_by"
     t.integer  "updated_by"
     t.datetime "created_at"

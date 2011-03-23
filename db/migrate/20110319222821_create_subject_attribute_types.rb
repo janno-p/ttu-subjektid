@@ -3,10 +3,9 @@ class CreateSubjectAttributeTypes < ActiveRecord::Migration
     create_table :subject_attribute_types do |t|
       t.integer :subject_type_id
       t.string :type_name, :limit => 200
-      t.string :data_type, :limit => 100
+      t.integer :data_type
       t.integer :orderby
       t.boolean :required
-      t.boolean :multiple_attributes
       t.boolean :created_by_default
       t.timestamps
     end
