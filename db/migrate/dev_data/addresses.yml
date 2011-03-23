@@ -9,7 +9,7 @@ aadress1:
   street_address: Liivalaia 34A-11
   zipcode: 5262633
 
-aadress1:
+aadress2:
   id: 2
   address_type_id: 2
   subject_id: 1
