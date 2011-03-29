@@ -42,5 +42,6 @@ attribute_type_6:
   id: 6
   subject_type_id: 4
   type_name: Allahindluse protsent
+  data_type: 2
   orderby: 2
   required: false

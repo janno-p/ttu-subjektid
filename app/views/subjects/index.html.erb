@@ -1,0 +1,35 @@
+<div>
+  <h1>Isikud</h1>
+  <p><%= link_to 'Lisa uus isik', new_subject_path(:stid => 1) %></p>
+  <table>
+    <tr>
+      <th>Eesnimi</th>
+      <th>Nimi</th>
+      <th>Isikukood</th>
+      <th>Sünniaeg</th>
+    </tr>
+    <% @people.each do |person| %>
+    <tr>
+      <td><%= person.first_name %></td>
+      <td><%= person.last_name %></td>
+      <td><%= person.identity_code %></td>
+      <td><%= person.birth_date %></td>
+    </tr>
+    <% end %>
+  </table>
+</div>
+
+<div>
+  <h1>Ettevõtted</h1>
+  <p><%= link_to 'Lisa uus ettevõte', new_subject_path(:stid => 2) %></p>
+  <table>
+    <tr>
+      <th>Nimi</th>
+    </tr>
+    <% @enterprises.each do |enterprise| %>
+    <tr>
+      <td><%= enterprise.full_name %></td>
+    </tr>
+    <% end %>
+  </table>
+</div>
