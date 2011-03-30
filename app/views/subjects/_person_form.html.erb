@@ -21,3 +21,5 @@
     <%= form.text_field :birth_date %>
   </div>
 </fieldset>
+
+<%= render :partial => 'address_form', :locals => { :form => form, :title => 'Põhiaadress' } %>

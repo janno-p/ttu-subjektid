@@ -1,0 +1,3 @@
+<%= form.fields_for(:person) do |person_form| %>
+  <%= render :partial => 'person_form', :locals => { :form => person_form, :title => 'Isiku üldandmed' } %>
+<% end %>
