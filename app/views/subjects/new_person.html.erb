@@ -1,5 +1,11 @@
 <div>
   <h1>Uue isiku lisamine</h1>
+  
+  <p>
+    <%= link_to 'Tagasi', subjects_path %> |
+    <%= link_to 'Lisa ettevõte', new_subject_path(:stid => 2) %>
+  </p>
+  
   <%= form_for(:subject, :url => subjects_path) do |f| %>
   <p style="color: red;">TODO: Validation errors</p>
   
@@ -26,6 +32,8 @@
       <%= f.text_field :birth_date %>
     </div>
   </fieldset>
+  
+  <%= render :partial => 'address_form', :locals => { :form => f, :title => 'Põhiaadress' } %>
   
   <div class="actions">
     <%= f.hidden_field :stid, :value => 1 %>

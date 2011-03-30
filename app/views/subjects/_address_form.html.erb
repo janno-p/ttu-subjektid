@@ -1,0 +1,30 @@
+<fieldset>
+  <legend><%= title %></legend>
+    
+  <%= form.fields_for :main_address do |address_form| %>
+    <div class="field">
+      <%= address_form.label :country, 'Riik' %><br />
+      <%= address_form.text_field :country %>
+    </div>
+    
+    <div class="field">
+      <%= address_form.label :county, 'Maakond' %><br />
+      <%= address_form.text_field :county %>
+    </div>
+    
+    <div class="field">
+      <%= address_form.label :town_village, 'Linn/vald' %><br />
+      <%= address_form.text_field :town_village %>
+    </div>
+    
+    <div class="field">
+      <%= address_form.label :steet_address, 'Tänav/küla' %><br />
+      <%= address_form.text_field :street_address %>
+    </div>
+    
+    <div class="field">
+      <%= address_form.label :zipcode, 'Postiindeks' %><br />
+      <%= address_form.text_field :zipcode %>
+    </div>
+  <% end %>
+</fieldset>

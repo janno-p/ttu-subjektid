@@ -1,0 +1,33 @@
+<div>
+  <h1>Uue ettevõtte lisamine</h1>
+  
+  <p>
+    <%= link_to 'Tagasi', subjects_path %> |
+    <%= link_to 'Lisa isik', new_subject_path(:stid => 1) %>
+  </p>
+  
+  <%= form_for(:subject, :url => subjects_path) do |f| %>
+  <p style="color: red">TODO: Validation errors</p>
+  
+  <fieldset>
+    <legend>Üldandmed</legend>
+    
+    <div class="field">
+      <%= f.label :name, 'Nimetus' %><br />
+      <%= f.text_field :name %>
+    </div>
+    
+    <div class="field">
+      <%= f.label :full_name, 'Ametlik nimi' %><br />
+      <%= f.text_field :full_name %>
+    </div>
+  </fieldset>
+  
+  <%= render :partial => 'address_form', :locals => { :form => f, :title => 'Juriidiline aadress' } %>
+    
+  <div class="actions">
+    <%= f.hidden_field :stid, :value => 2 %>
+    <%= f.submit 'Lisa' %>
+  </div>
+  <% end %>
+</div>
