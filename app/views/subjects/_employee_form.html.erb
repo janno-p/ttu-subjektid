@@ -1,3 +1,17 @@
 <%= form.fields_for(:person) do |person_form| %>
   <%= render :partial => 'person_form', :locals => { :form => person_form, :title => 'Isiku üldandmed' } %>
 <% end %>
+
+<fieldset>
+  <legend>Töökoha andmed</legend>
+  
+  <div class="field">
+    <%= form.label :enterprise, 'Ettevõte' %><br />
+    <%= form.collection_select :enterprise, @enterprises, :id, :name, :include_blank => true %>
+  </div>
+  
+  <div class="field">
+    <%= form.label :active, 'On aktiivne töötaja' %><br />
+    <%= form.check_box :active %>
+  </div>
+</fieldset>

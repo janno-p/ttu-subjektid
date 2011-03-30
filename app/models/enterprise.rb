@@ -7,4 +7,5 @@ class Enterprise < ActiveRecord::Base
   include Extensions::Subject
   include Extensions::Address
   include Extensions::Contact
+  has_many :employees
 end

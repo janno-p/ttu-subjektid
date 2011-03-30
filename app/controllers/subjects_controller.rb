@@ -15,6 +15,8 @@ class SubjectsController < ApplicationController
     end
     
     @subject = subject_type.new
+    @enterprises = Enterprise.all(:order => 'name ASC') if @subject.is_a?(Employee)
+    
     respond_to do |format|
       format.html
     end
