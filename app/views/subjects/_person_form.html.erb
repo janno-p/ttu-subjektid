@@ -1,0 +1,23 @@
+<fieldset>
+  <legend><%= title %></legend>
+
+  <div class="field">
+    <%= form.label :first_name, 'Eesnimi' %><br />
+    <%= form.text_field :first_name %>
+  </div>
+  
+  <div class="field">
+    <%= form.label :last_name, 'Perekonnanimi' %><br />
+    <%= form.text_field :last_name %>
+  </div>
+  
+  <div class="field">
+    <%= form.label :identity_code, 'Isikukood' %><br />
+    <%= form.text_field :identity_code %>
+  </div>
+  
+  <div class="field">
+    <%= form.label :birth_date, 'Sünniaeg' %><br />
+    <%= form.text_field :birth_date %>
+  </div>
+</fieldset>

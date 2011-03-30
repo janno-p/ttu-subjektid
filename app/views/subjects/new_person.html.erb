@@ -9,34 +9,11 @@
   <%= form_for(:subject, :url => subjects_path) do |f| %>
   <p style="color: red;">TODO: Validation errors</p>
   
-  <fieldset>
-    <legend>Üldandmed</legend>
-  
-    <div class="field">
-      <%= f.label :first_name, 'Eesnimi' %><br />
-      <%= f.text_field :first_name %>
-    </div>
-    
-    <div class="field">
-      <%= f.label :last_name, 'Perekonnanimi' %><br />
-      <%= f.text_field :last_name %>
-    </div>
-    
-    <div class="field">
-      <%= f.label :identity_code, 'Isikukood' %><br />
-      <%= f.text_field :identity_code %>
-    </div>
-    
-    <div class="field">
-      <%= f.label :birth_date, 'Sünniaeg' %><br />
-      <%= f.text_field :birth_date %>
-    </div>
-  </fieldset>
-  
+  <%= render :partial => 'person_form', :locals => { :form => f, :title => 'Üldandmed' } %>
   <%= render :partial => 'address_form', :locals => { :form => f, :title => 'Põhiaadress' } %>
   
   <div class="actions">
-    <%= f.hidden_field :stid, :value => 1 %>
+    <%= f.hidden_field :stid, :value => @subject.class::SUBJECT_TYPE %>
     <%= f.submit 'Lisa' %>
   </div>
   
