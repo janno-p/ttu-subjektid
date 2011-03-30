@@ -31,4 +31,14 @@ private
     when SubjectType::PERSON then Person
     end
   end
+  
+  def load_attribute_types
+    attributes = {}
+    if @subject.is_a?(Person) or @subject.is_a?(Employee)
+      attributes[:person] = SubjectAttributeType.where('subject_type_id = ?', [SubjectType::PERSON])
+    end
+    if @subject.is_a?(Employee)
+      attributes[:employee] = SubjectAttributeType.where('subject_type_id = ?', [SubjectType::EMPLOYEE])
+    end
+  end
 end

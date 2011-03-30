@@ -1,22 +1,22 @@
-<div>
-  <h1><%= new_subject_form_title(@subject) %></h1>
-  
-  <p>
-    <%= link_to 'Tagasi', subjects_path %>
-    <% unless @subject.is_a?(Person) %>
-      | <%= link_to 'Lisa isik', new_subject_path(:stid => SubjectType::PERSON) %>
-    <% end %>
-    <% unless @subject.is_a?(Employee) %>
-      | <%= link_to 'Lisa töötaja', new_subject_path(:stid => SubjectType::EMPLOYEE) %>
-    <% end %>
-    <% unless @subject.is_a?(Enterprise) %>
-      | <%= link_to 'Lisa ettevõte', new_subject_path(:stid => SubjectType::ENTERPRISE) %>
-    <% end %>
-  </p>
-  
-  <%= form_for(:subject, :url => subjects_path) do |form| %>
-  <p style="color: red;">TODO: Validation errors!</p>
-  
+<h1><%= new_subject_form_title(@subject) %></h1>
+
+<p>
+  <%= link_to 'Tagasi', subjects_path %>
+  <% unless @subject.is_a?(Person) %>
+    | <%= link_to 'Lisa isik', new_subject_path(:stid => SubjectType::PERSON) %>
+  <% end %>
+  <% unless @subject.is_a?(Employee) %>
+    | <%= link_to 'Lisa töötaja', new_subject_path(:stid => SubjectType::EMPLOYEE) %>
+  <% end %>
+  <% unless @subject.is_a?(Enterprise) %>
+    | <%= link_to 'Lisa ettevõte', new_subject_path(:stid => SubjectType::ENTERPRISE) %>
+  <% end %>
+</p>
+
+<%= form_for(:subject, :url => subjects_path) do |form| %>
+<p style="color: red;">TODO: Validation errors!</p>
+
+<div class="column-left">
   <% if @subject.is_a?(Person) %>
     <%= render :partial => 'person_form', :locals => { :form => form, :title => 'Üldandmed' } %>
   <% end %>
@@ -28,10 +28,20 @@
   <% if @subject.is_a?(Enterprise) %>
     <%= render :partial => 'enterprise_form', :locals => { :form => form, :title => 'Üldandmed' } %>
   <% end %>
-  
-  <div class="actions">
-    <%= form.hidden_field :stid, :value => @subject.class::SUBJECT_TYPE %>
-    <%= form.submit 'Lisa' %>
-  </div>
-  <% end %>
 </div>
+
+<div class="column-right">
+  <fieldset>
+    <legend>Isiku attribuudid</legend>
+  </fieldset>
+  
+  <fieldset>
+    <legend>Töötaja attribuudid</legend>
+  </fieldset>
+</div>
+
+<div class="actions">
+  <%= form.hidden_field :stid, :value => @subject.class::SUBJECT_TYPE %>
+  <%= form.submit 'Lisa' %>
+</div>
+<% end %>

@@ -1,0 +1,23 @@
+body,html {
+	margin: 0;
+	padding: 0;
+}
+
+div.content {
+	margin: 0 auto;
+	width: 520px;
+}
+
+div.actions {
+	clear: both;
+}
+
+div.column-left {
+	float: left;
+	width: 250px;
+}
+
+div.column-right {
+	float: right;
+	width: 250px;
+}
