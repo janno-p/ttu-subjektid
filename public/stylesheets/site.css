@@ -21,3 +21,25 @@ div.column-right {
 	float: right;
 	width: 250px;
 }
+
+div.field label {
+	color: #333333;
+	font-family: sans;
+	font-size: 11px;
+}
+
+div.field input {
+	border: 1px solid gray;
+	width: 220px;
+}
+
+div.field input:focus {
+	border-color: #33aaee;
+}
+
+fieldset {
+	color: black;
+	font-family: sans;
+	font-size: 12px;
+	margin-bottom: 5px;
+}

@@ -31,13 +31,39 @@
 </div>
 
 <div class="column-right">
-  <fieldset>
-    <legend>Isiku attribuudid</legend>
-  </fieldset>
+  <% if @subject.is_a?(Person) or @subject.is_a?(Employee) %>
+    <%= render :partial => 'subject_attributes', :locals => {
+      :form => form,
+      :title => 'Isiku atribuudid',
+      :attributes => @subject.attributes_for(SubjectType::PERSON),
+      :fields_for => :person,
+    } %>
+  <% end %>
   
-  <fieldset>
-    <legend>Töötaja attribuudid</legend>
-  </fieldset>
+  <% if @subject.is_a?(Enterprise) %>
+    <%= render :partial => 'subject_attributes', :locals => {
+      :form => form,
+      :title => 'Ettevõtte atribuudid',
+      :attributes => @subject.attributes_for(SubjectType::ENTERPRISE),
+      :fields_for => :enterprise,
+    } %>
+  <% end %>
+  
+  <% if @subject.is_a?(Employee) %>
+    <%= render :partial => 'subject_attributes', :locals => {
+      :form => form,
+      :title => 'Töötaja atribuudid',
+      :attributes => @subject.attributes_for(SubjectType::EMPLOYEE),
+      :fields_for => :employee,
+    } %>
+  <% end %>
+  
+  <%= render :partial => 'subject_attributes', :locals => {
+    :form => form,
+    :title => 'Kliendi atribuudid',
+    :attributes => @subject.attributes_for(SubjectType::CUSTOMER),
+    :fields_for => :customer,
+  } %>
 </div>
 
 <div class="actions">

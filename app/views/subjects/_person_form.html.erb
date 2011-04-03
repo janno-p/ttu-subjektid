@@ -20,6 +20,13 @@
     <%= form.label :birth_date, 'Sünniaeg' %><br />
     <%= form.text_field :birth_date %>
   </div>
+  
+  <%= form.fields_for :customer do |child_form| %>
+  <div class="field">
+    <%= child_form.label :is_client, 'On klient' %><br />
+    <%= child_form.check_box :is_client %>
+  </div>
+  <% end %>
 </fieldset>
 
 <%= render :partial => 'address_form', :locals => { :form => form, :title => 'Põhiaadress' } %>

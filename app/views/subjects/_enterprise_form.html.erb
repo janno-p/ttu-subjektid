@@ -10,6 +10,13 @@
     <%= form.label :full_name, 'Ametlik nimi' %><br />
     <%= form.text_field :full_name %>
   </div>
+  
+  <%= form.fields_for :customer do |child_form| %>
+  <div class="field">
+    <%= child_form.label :is_client, 'On klient' %><br />
+    <%= child_form.check_box :is_client %>
+  </div>
+  <% end %>
 </fieldset>
 
 <%= render :partial => 'address_form', :locals => { :form => form, :title => 'Juriidiline aadress' } %>
