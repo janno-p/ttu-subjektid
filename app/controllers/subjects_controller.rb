@@ -22,6 +22,10 @@ class SubjectsController < ApplicationController
     end
   end
   
+  def create
+    
+  end
+  
 private
 
   def get_subject_type(subject_type_id)

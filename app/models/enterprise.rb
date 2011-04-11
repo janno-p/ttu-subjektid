@@ -1,11 +1,13 @@
-require 'address_extensions'
-require 'contact_extensions'
-require 'subject_extensions'
+require 'extensions/address'
+require 'extensions/contact'
+require 'extensions/subject'
+require 'extensions/customer'
 
 class Enterprise < ActiveRecord::Base
   SUBJECT_TYPE = SubjectType::ENTERPRISE
   include Extensions::Subject
   include Extensions::Address
   include Extensions::Contact
+  include Extensions::Customer
   has_many :employees
 end

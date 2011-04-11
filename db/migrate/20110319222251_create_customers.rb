@@ -3,11 +3,9 @@ class CreateCustomers < ActiveRecord::Migration
     create_table :customers do |t|
       t.integer :subject_id
       t.integer :subject_type_id
-      t.timestamps
     end
     
-    add_index :customers, :subject_id
-    add_index :customers, :subject_type_id
+    add_index :customers, [:subject_id, :subject_type_id], :unique => true
     
     if Rails.env.development?
       directory = %W(#{Rails.root}/db/migrate/dev_data)

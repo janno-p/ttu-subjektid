@@ -1,4 +1,4 @@
-require 'subject_extensions'
+require 'extensions/subject'
 
 class Employee < ActiveRecord::Base
   SUBJECT_TYPE = SubjectType::EMPLOYEE
