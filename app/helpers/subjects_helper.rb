@@ -11,9 +11,9 @@ module SubjectsHelper
     "Uue #{word} lisamine"
   end
   
-  def attribute_field(attribute, form)
-    html = form.label("attribute_#{attribute.orderby}", attribute.type_name)
+  def attribute_field(object_name, attribute)
+    html = label(object_name, "attribute_#{attribute.orderby}", attribute.type_name)
     html << '<br />'.html_safe
-    html << form.text_field("attribute_#{attribute.orderby}")
+    html << text_field(object_name, "attribute_#{attribute.orderby}")
   end
 end

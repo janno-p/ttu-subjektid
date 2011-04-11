@@ -23,7 +23,19 @@ class SubjectsController < ApplicationController
   end
   
   def create
+    puts params[:stid]
+    type = get_subject_type(params['stid'])
+    puts "#{params[:stid]} #{type}"
+    #if type.nil?
+    #  redirect_to :action => :index
+    #  return
+    #end
     
+    @subject = type.new(params[:subject])
+    
+    respond_to do |format|
+      format.html { redirect_to(@subject, :notice => 'Subject was successfully created.') }
+    end
   end
   
 private

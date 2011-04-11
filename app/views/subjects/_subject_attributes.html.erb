@@ -1,15 +1,10 @@
 <% if attributes.count > 0 %>
 <fieldset>
 	<legend><%= title %></legend>
-	
-	<%= form.fields_for fields_for do |attributes_form| %>
-  
   <% attributes.each do |attribute| %>
   <div class="field">
-    <%= attribute_field(attribute, attributes_form) %>
+    <%= attribute_field(scope, attribute) %>
   </div>
-  <% end %>
-  
   <% end %>
 </fieldset>
 <% end %>

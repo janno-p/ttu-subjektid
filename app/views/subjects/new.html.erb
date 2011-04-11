@@ -33,41 +33,37 @@
 <div class="column-right">
   <% if @subject.is_a?(Person) or @subject.is_a?(Employee) %>
     <%= render :partial => 'subject_attributes', :locals => {
-      :form => form,
+      :scope => :person_attributes,
       :title => 'Isiku atribuudid',
-      :attributes => @subject.attributes_for(SubjectType::PERSON),
-      :fields_for => :person,
+      :attributes => @subject.attributes_for(SubjectType::PERSON)
     } %>
   <% end %>
   
   <% if @subject.is_a?(Enterprise) %>
     <%= render :partial => 'subject_attributes', :locals => {
-      :form => form,
+      :scope => :enterprise_attributes,
       :title => 'Ettevõtte atribuudid',
-      :attributes => @subject.attributes_for(SubjectType::ENTERPRISE),
-      :fields_for => :enterprise,
+      :attributes => @subject.attributes_for(SubjectType::ENTERPRISE)
     } %>
   <% end %>
   
   <% if @subject.is_a?(Employee) %>
     <%= render :partial => 'subject_attributes', :locals => {
-      :form => form,
+      :scope => :employee_attributes,
       :title => 'Töötaja atribuudid',
-      :attributes => @subject.attributes_for(SubjectType::EMPLOYEE),
-      :fields_for => :employee,
+      :attributes => @subject.attributes_for(SubjectType::EMPLOYEE)
     } %>
   <% end %>
   
   <%= render :partial => 'subject_attributes', :locals => {
-    :form => form,
+    :scope => :customer_attributes,
     :title => 'Kliendi atribuudid',
-    :attributes => @subject.attributes_for(SubjectType::CUSTOMER),
-    :fields_for => :customer,
+    :attributes => @subject.attributes_for(SubjectType::CUSTOMER)
   } %>
 </div>
 
 <div class="actions">
-  <%= form.hidden_field :stid, :value => @subject.class::SUBJECT_TYPE %>
+  <%= hidden_field_tag :stid, @subject.class::SUBJECT_TYPE %>
   <%= form.submit 'Lisa' %>
 </div>
 <% end %>
