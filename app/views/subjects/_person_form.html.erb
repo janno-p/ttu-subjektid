@@ -1,30 +1,34 @@
+<% title = 'Üldandmed' unless local_assigns.has_key?(:title) -%>
+<% scope = :subject unless local_assigns.has_key?(:scope) -%>
 <fieldset>
   <legend><%= title %></legend>
 
+<%= fields_for scope do |f| -%>
   <div class="field">
-    <%= form.label :first_name, 'Eesnimi' %><br />
-    <%= form.text_field :first_name %>
+    <%= f.label :first_name, 'Eesnimi' %><br />
+    <%= f.text_field :first_name, :value => params[:subject][:first_name] %>
   </div>
   
   <div class="field">
-    <%= form.label :last_name, 'Perekonnanimi' %><br />
-    <%= form.text_field :last_name %>
+    <%= f.label :last_name, 'Perekonnanimi' %><br />
+    <%= f.text_field :last_name %>
   </div>
   
   <div class="field">
-    <%= form.label :identity_code, 'Isikukood' %><br />
-    <%= form.text_field :identity_code %>
+    <%= f.label :identity_code, 'Isikukood' %><br />
+    <%= f.text_field :identity_code %>
   </div>
   
   <div class="field">
-    <%= form.label :birth_date, 'Sünniaeg' %><br />
-    <%= form.text_field :birth_date %>
+    <%= f.label :birth_date, 'Sünniaeg' %><br />
+    <%= f.text_field :birth_date %>
   </div>
   
   <div class="field">
     <%= label_tag :is_client, 'On klient' %><br />
     <%= check_box_tag :is_client %>
   </div>
+<% end %>
 </fieldset>
 
-<%= render :partial => 'address_form', :locals => { :form => form, :title => 'Põhiaadress' } %>
+<%= render :partial => 'address_form', :locals => { :title => 'Põhiaadress' } %>

@@ -9,4 +9,14 @@ class Person < ActiveRecord::Base
   include Extensions::Address
   include Extensions::Contact
   include Extensions::Customer
+  
+  validates :first_name, :presence => true
+  validates :last_name, :presence => true
+  
+  def self.create(params)    
+    person = Person.new(params[:subject])
+    address = Address.new(params[:address])
+    person.main_address = address
+    person
+  end
 end

@@ -1,7 +1,7 @@
 <fieldset>
   <legend><%= title %></legend>
-  <%= fields_for :address do |f| -%>
-  
+
+<%= fields_for :address do |f| -%>  
   <div class="field">
     <%= f.label :country, 'Riik' %><br />
     <%= f.text_field :country %>
@@ -26,5 +26,5 @@
     <%= f.label :zipcode, 'Postiindeks' %><br />
     <%= f.text_field :zipcode %>
   </div>
-  <% end %>
+<% end %>
 </fieldset>

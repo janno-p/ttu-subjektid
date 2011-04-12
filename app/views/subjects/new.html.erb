@@ -18,15 +18,15 @@
 
 <div class="column-left">
   <% if @subject.is_a?(Person) %>
-    <%= render :partial => 'person_form', :locals => { :form => form, :title => 'Üldandmed' } %>
+    <%= render :partial => 'person_form' %>
   <% end %>
   
   <% if @subject.is_a?(Employee) %>
-    <%= render :partial => 'employee_form', :locals => { :form => form } %>
+    <%= render :partial => 'employee_form' %>
   <% end %>
   
   <% if @subject.is_a?(Enterprise) %>
-    <%= render :partial => 'enterprise_form', :locals => { :form => form, :title => 'Üldandmed' } %>
+    <%= render :partial => 'enterprise_form' %>
   <% end %>
 </div>
 

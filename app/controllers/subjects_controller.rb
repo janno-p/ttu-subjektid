@@ -31,10 +31,14 @@ class SubjectsController < ApplicationController
     #  return
     #end
     
-    @subject = type.new(params[:subject])
+    @subject = type.create(params[:subject])
     
     respond_to do |format|
-      format.html { redirect_to(@subject, :notice => 'Subject was successfully created.') }
+      if @subject.save
+        format.html { redirect_to(subject_path(@subject, :stid => @subject.class::SUBJECT_TYPE), :notice => 'Subject was successfully created.') }
+      else
+        format.html { render :action => :new }
+      end
     end
   end
   
