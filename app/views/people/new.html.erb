@@ -1,0 +1,45 @@
+<h1>Uue isiku lisamine</h1>
+
+<p>
+	<%= link_to 'Tagasi', root_path %> |
+	<%= link_to 'Lisa töötaja', new_employee_path %> |
+	<%= link_to 'Lisa ettevõte', new_enterprise_path %>
+</p>
+
+<%= form_for(@person) do |form| %>
+	<p style="color: red;">TODO: Validation errors!</p>
+	
+	<div class="column-left">
+		<fieldset>
+			<legend>Üldandmed</legend>
+			
+			<div class="field">
+				<%= form.label :first_name, 'Eesnimi' %><br />
+				<%= form.text_field :first_name %>
+			</div>
+			
+			<div class="field">
+				<%= form.label :last_name, 'Perekonnanimi' %><br />
+				<%= form.text_field :last_name %>
+			</div>
+			
+			<div class="field">
+				<%= form.label :identity_code, 'Isikukood' %><br />
+				<%= form.text_field :identity_code %>
+			</div>
+			
+			<div class="field">
+				<%= form.label :birth_date, 'Sünniaeg' %><br />
+				<%= form.text_field :birth_date %>
+			</div>
+		</fieldset>
+	</div>
+	
+	<div class="column-right">
+		
+	</div>
+	
+	<div class="actions">
+		<%= form.submit 'Lisa' %>
+	</div>
+<% end %>

@@ -18,5 +18,6 @@ protected
   
   def set_current_user
     @current_user = UserAccount.find_by_id(session[:user_id])
+    AuditObserver.current_user = @current_user
   end
 end

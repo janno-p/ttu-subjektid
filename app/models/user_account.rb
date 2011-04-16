@@ -1,9 +1,6 @@
 require 'digest/md5'
-require 'extensions/auditable'
 
 class UserAccount < ActiveRecord::Base
-  include Extensions::Auditable
-  
   belongs_to :employee, :foreign_key => 'subject_id'
   
   attr_accessor :password_confirmation

@@ -19,4 +19,7 @@ class SiteController < ApplicationController
     flash[:notice] = 'Logged out'
     redirect_to :action => :sign_in
   end
+  
+  def index
+  end
 end
