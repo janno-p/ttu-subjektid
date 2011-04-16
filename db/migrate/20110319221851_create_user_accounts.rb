@@ -14,6 +14,7 @@ class CreateUserAccounts < ActiveRecord::Migration
       t.timestamps
     end
     
+    add_index :user_accounts, :username, :unique => true
     add_index :user_accounts, [ :username, :passw, :status ]
     add_index :user_accounts, :subject_type_id
     add_index :user_accounts, :subject_id

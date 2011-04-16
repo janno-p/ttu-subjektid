@@ -7,6 +7,13 @@
   <%= csrf_meta_tag %>
 </head>
 <body>
+  <div id="header" style="text-align: right">
+  <% unless current_user.nil? %>
+  <%= current_user.employee.person.name %><br />
+  <%= current_user.employee.enterprise.name %><br />
+  <%= link_to 'Logi välja', sign_out_path %>
+  <% end %>
+  </div>
 <div class="content">
 <%= yield %>
 </div>

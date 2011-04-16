@@ -1,5 +1,8 @@
 Subjektid::Application.routes.draw do
   
+  match "/site/sign_in" => 'site#sign_in', :as => :sign_in
+  match "/site/sign_out" => 'site#sign_out', :as => :sign_out
+
   resources :subjects
   
   root :to => 'subjects#index'

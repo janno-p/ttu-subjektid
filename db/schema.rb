@@ -58,14 +58,11 @@ ActiveRecord::Schema.define(:version => 20110319223534) do
   add_index "contacts", ["value_text"], :name => "index_contacts_on_value_text"
 
   create_table "customers", :force => true do |t|
-    t.integer  "subject_id"
-    t.integer  "subject_type_id"
-    t.datetime "created_at"
-    t.datetime "updated_at"
+    t.integer "subject_id"
+    t.integer "subject_type_id"
   end
 
-  add_index "customers", ["subject_id"], :name => "index_customers_on_subject_id"
-  add_index "customers", ["subject_type_id"], :name => "index_customers_on_subject_type_id"
+  add_index "customers", ["subject_id", "subject_type_id"], :name => "index_customers_on_subject_id_and_subject_type_id", :unique => true
 
   create_table "employee_role_types", :force => true do |t|
     t.string "type_name", :limit => 200
@@ -195,5 +192,6 @@ ActiveRecord::Schema.define(:version => 20110319223534) do
   add_index "user_accounts", ["subject_id"], :name => "index_user_accounts_on_subject_id"
   add_index "user_accounts", ["subject_type_id"], :name => "index_user_accounts_on_subject_type_id"
   add_index "user_accounts", ["username", "passw", "status"], :name => "index_user_accounts_on_username_and_passw_and_status"
+  add_index "user_accounts", ["username"], :name => "index_user_accounts_on_username", :unique => true
 
 end

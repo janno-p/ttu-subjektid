@@ -1,0 +1,25 @@
+<h1>Subjektide IS</h1>
+
+<p>Infosüsteemi kasutamiseks on vajalik töötaja identifitseerimine.</p>
+
+<div>
+<%= form_tag do %>
+  <fieldset>
+    <legend>Töötaja sisselogimine</legend>
+    
+    <div class="field">
+      <%= label_tag :username, 'Kasutajanimi' %><br />
+      <%= text_field_tag :username, params[:username] %>
+    </div>
+    
+    <div class="field">
+      <%= label_tag :password, 'Salasõna' %><br />
+      <%= password_field_tag :password %>
+    </div>
+    
+    <div class="actions">
+      <%= submit_tag 'Logi sisse' %>
+    </div>
+  </fieldset>
+<% end %>
+</div>
