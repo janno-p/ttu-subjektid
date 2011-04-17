@@ -1,0 +1,10 @@
+<%= field_set_tag title do %>
+  <%= fields_for scope do |f| %>
+    <% properties.each do |p| %>
+    <div class="field">
+      <%= f.label p.name, p.subject_attribute_type.type_name %><br />
+      <%= f.text_field p.name, :value => p.value %>
+    </div>
+    <% end %>
+  <% end %>
+<% end %>

@@ -10,7 +10,7 @@ module Extensions
   
   private
     def set_subject_type(item)
-      item.subject_type = SubjectType::find(self.class::SUBJECT_TYPE)
+      item.subject_type_id = self.class::SUBJECT_TYPE
     end
   end
 end

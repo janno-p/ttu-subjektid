@@ -33,6 +33,10 @@ div.field input {
 	width: 220px;
 }
 
+div.field input.check-box {
+  width: auto;
+}
+
 div.field input:focus {
 	border-color: #33aaee;
 }

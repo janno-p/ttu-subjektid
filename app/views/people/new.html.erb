@@ -32,11 +32,30 @@
 				<%= form.label :birth_date, 'Sünniaeg' %><br />
 				<%= form.text_field :birth_date %>
 			</div>
+      
+      <div class="field">
+        <%= label_tag :is_customer, 'Kas on klient?' %>
+        <%= check_box_tag :is_customer, '1', @person.is_customer?, :class => 'check-box' %>
+      </div>
 		</fieldset>
+    
+    <%= render :partial => 'subjects/address_form', :locals => { :title => 'Põhiaadress' } %>
 	</div>
 	
 	<div class="column-right">
-		
+    <%= render :partial => 'subjects/attributes', :locals => {
+      :title => 'Isiku atribuudid',
+      :scope => :person_properties,
+      :properties => @person.properties
+      } %>
+      
+    <% if @person.is_customer? %>
+      <%= render :partial => 'subjects/attributes', :locals => {
+        :title => 'Kliendi attribuudid',
+        :scope => :customer_properties,
+        :properties => @person.customer.properties
+        } %>
+    <% end %>
 	</div>
 	
 	<div class="actions">

@@ -1,8 +1,8 @@
 Subjektid::Application.routes.draw do
   scope '/subjects' do
-    resources :people, :except => :index
-    resources :employees, :except => :index
-    resources :enterprises, :except => :index
+    resources :people, :except => [:index, :show]
+    resources :employees, :except => [:index, :show]
+    resources :enterprises, :except => [:index, :show]
   end
   
   match '/site/sign_in' => 'site#sign_in', :as => :sign_in

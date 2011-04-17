@@ -3,7 +3,7 @@ module Extensions
     def self.included(base)
       base.class_eval do
         has_one :customer,
-                :foreign_key => 'subject_id',
+                :foreign_key => :subject_id,
                 :conditions => "subject_type_id = #{base::SUBJECT_TYPE}",
                 :readonly => true
       end
