@@ -1,12 +1,15 @@
 require 'extensions/address'
+require 'extensions/subject_attribute'
 require 'extensions/contact'
 require 'extensions/subject'
 require 'extensions/customer'
 
 class Person < ActiveRecord::Base
   SUBJECT_TYPE = SubjectType::PERSON
+  
   include Extensions::Subject
   include Extensions::Address
+  include Extensions::SubjectAttribute
   include Extensions::Contact
   include Extensions::Customer
   
